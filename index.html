@@ -3,91 +3,146 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CV - RASOAMANANAN Johajedidia</title>
+    <title>CV - RASOAMANANAN Johary jedidia</title>
     
     <!-- Polices de Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Fira+Code:wght@700&display=swap" rel="stylesheet">
     
     <!-- Fichier CSS -->
     <link rel="stylesheet" href="style.css">
     
-    <!-- Icônes (Feather Icons) -->
-    <script src="https://unpkg.com/feather-icons"></script>
+    <!-- Icônes (Font Awesome) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
 
     <div class="container">
+        <div class="theme-switcher">
+            <button class="btn-toggle">
+                <span class="light-icon"><i class="fa-solid fa-sun"></i></span>
+                <span class="dark-icon"><i class="fa-solid fa-moon"></i></span>
+            </button>
+        </div>
+
         <aside class="sidebar">
             <div class="profile">
                 <div class="profile-picture">
                     <!-- L'image de profil sera en arrière-plan via CSS -->
                 </div>
-                <h1 class="profile-name">RASOAMANANAN Johajedidia</h1>
+                <h1 class="profile-name">RASOAMANANA Johary Jedidia</h1>
                 <h2 class="profile-title">Étudiant en Informatique</h2>
             </div>
 
             <div class="contact-info">
                 <h3 class="sidebar-title">Contact</h3>
                 <ul>
-                    <li><i data-feather="mail"></i> rsmn@gamail.com</li>
-                    <li><i data-feather="phone"></i> +261 32 30 672 92</li>
+                    <li><i class="fa-solid fa-envelope"></i> <a href="mailto:rsmnjeddy@gmail.com">rsmnjeddy@gmail.com</a></li>
+                    <li><i class="fa-solid fa-phone"></i> +261 32 30 672 92</li>
+                    <li><i class="fa-brands fa-github"></i> <a href="https://github.com/rasoamanana" target="_blank">GitHub</a></li>
+                    <li><i class="fa-brands fa-linkedin"></i> <a href="https://www.linkedin.com/in/jeddy-rasoamanana-8543a733a/" target="_blank">LinkedIn</a></li>
                 </ul>
             </div>
 
             <div class="languages">
                 <h3 class="sidebar-title">Langues</h3>
                 <ul>
-                    <li><strong>Malgache :</strong> Maternel</li>
-                    <li><strong>Français :</strong> Courant</li>
-                    <li><strong>Anglais :</strong> Débutant</li>
+                    <li class="language-item">
+                        <span>Malgache (Maternel)</span>
+                        <div class="progress-bar"><div class="progress" style="width: 100%;"></div></div>
+                    </li>
+                    <li class="language-item">
+                        <span>Français (Courant)</span>
+                        <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                    </li>
+                    <li class="language-item">
+                        <span>Anglais (Débutant)</span>
+                        <div class="progress-bar"><div class="progress" style="width: 30%;"></div></div>
+                    </li>
                 </ul>
             </div>
             
-            <div class="theme-switcher">
-                <button class="btn-toggle">
-                    <span class="light-icon"><i data-feather="sun"></i></span>
-                    <span class="dark-icon"><i data-feather="moon"></i></span>
-                </button>
+            <div class="hard-skills">
+                <h3 class="sidebar-title">Tech Stack</h3>
+                <div class="skills-list">
+                    <div class="skill-tag"><i class="fa-brands fa-html5"></i> HTML5</div>
+                    <div class="skill-tag"><i class="fa-brands fa-css3-alt"></i> CSS3</div>
+                    <div class="skill-tag"><i class="fa-brands fa-js"></i> JavaScript</div>
+                    <div class="skill-tag"><i class="fa-brands fa-git-alt"></i> Git</div>
+                    <div class="skill-tag"><i class="fa-solid fa-code"></i> VS Code</div>
+                </div>
+            </div>
+
+            <div class="soft-skills-sidebar">
+                <h3 class="sidebar-title">Soft Skills</h3>
+                <ul class="check-list">
+                    <li><i class="fa-solid fa-check"></i> Communication</li>
+                    <li><i class="fa-solid fa-check"></i> Esprit d'analyse</li>
+                    <li><i class="fa-solid fa-check"></i> Travail d'équipe</li>
+                </ul>
             </div>
         </aside>
 
         <main class="main-content">
+            <section class="profile-section">
+                <h3><i class="fa-solid fa-user-astronaut"></i> Profil</h3>
+                <p class="profile-text">
+                    Étudiant en L1 Informatique passionné par le Web. Fort d'un parcours littéraire (<strong>Bacc A2</strong>), je combine une <strong>logique de programmation</strong> rigoureuse avec une excellente capacité de <strong>communication</strong>. Je cherche à concevoir des interfaces performantes et accessibles.
+                </p>
+            </section>
+
             <section class="education-section">
-                <h3><i data-feather="award"></i> Formation</h3>
+                <h3><i class="fa-solid fa-award"></i> Formation</h3>
                 <div class="timeline">
                     <div class="timeline-item">
                         <div class="timeline-date">En cours</div>
                         <div class="timeline-content">
                             <h4>Licence 1 en Informatique</h4>
-                            <p>UPA Ambohidratrimo</p>
+                            <p>UPEF ANDRAHARO</p>
                         </div>
                     </div>
                     <div class="timeline-item">
                         <div class="timeline-date">2023</div>
                         <div class="timeline-content">
                             <h4>Baccalauréat Série A2</h4>
-                            <p>Obtention du diplôme</p>
                         </div>
                     </div>
                 </div>
             </section>
 
-            <section class="skills-section">
-                <h3><i data-feather="code"></i> Compétences Frontend</h3>
-                <div class="skills-grid">
-                    <div class="skill-item">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5 Icon" />
-                        <span>HTML5</span>
+            <section class="projects-section">
+                <h3><i class="fa-solid fa-diagram-project"></i> Réalisations</h3>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <h4>Portfolio Interactif & CV</h4>
+                        <p><strong>Réalisation :</strong> Conception d'une interface responsive type "Dashboard" avec switch de thèmes (Light/Dark mode).</p>
+                        <p class="tech-stack"><strong>Technos :</strong> HTML5, CSS3 (Grid/Flexbox), JavaScript ES6.</p>
                     </div>
-                    <div class="skill-item">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3 Icon" />
-                        <span>CSS3</span>
+                    <div class="project-card">
+                        <h4>Site Web Vitrine Dynamique</h4>
+                        <p><strong>Réalisation :</strong> Création d'un site multipage avec menus interactifs, animations fluides et formulaires de contact.</p>
+                        <p class="tech-stack"><strong>Technos :</strong> Manipulation du DOM, Animations CSS, Validation JS.</p>
                     </div>
-                    <div class="skill-item">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript Icon" />
-                        <span>JavaScript</span>
+                    <div class="project-card">
+                        <h4>Site Statique Institutionnel</h4>
+                        <p><strong>Réalisation :</strong> Intégration fidèle d'une maquette pour une présentation institutionnelle optimisée.</p>
+                        <p class="tech-stack"><strong>Technos :</strong> HTML Sémantique, SEO, Accessibilité (A11y).</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="approach-section">
+                <h3><i class="fa-solid fa-microchip"></i> Approche Technique</h3>
+                <div class="approach-grid">
+                    <div class="approach-item">
+                        <i class="fa-solid fa-broom"></i> <span>Clean Code</span>
+                    </div>
+                    <div class="approach-item">
+                        <i class="fa-brands fa-google"></i> <span>SEO Friendly</span>
+                    </div>
+                    <div class="approach-item">
+                        <i class="fa-solid fa-universal-access"></i> <span>Accessibilité</span>
                     </div>
                 </div>
             </section>
@@ -95,8 +150,5 @@
     </div>
 
     <script src="app.js"></script>
-    <script>
-      feather.replace(); // Active les icônes Feather
-    </script>
 </body>
 </html>
