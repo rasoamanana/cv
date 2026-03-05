@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - RASOAMANANAN Johajedidia</title>
+    
+    <!-- Polices de Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+    
+    <!-- Fichier CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Icônes (Feather Icons) -->
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+
+    <div class="container">
+        <aside class="sidebar">
+            <div class="profile">
+                <div class="profile-picture">
+                    <!-- L'image de profil sera en arrière-plan via CSS -->
+                </div>
+                <h1 class="profile-name">RASOAMANANAN Johajedidia</h1>
+                <h2 class="profile-title">Étudiant en Informatique</h2>
+            </div>
+
+            <div class="contact-info">
+                <h3 class="sidebar-title">Contact</h3>
+                <ul>
+                    <li><i data-feather="mail"></i> rsmn@gamail.com</li>
+                    <li><i data-feather="phone"></i> +261 32 30 672 92</li>
+                </ul>
+            </div>
+
+            <div class="languages">
+                <h3 class="sidebar-title">Langues</h3>
+                <ul>
+                    <li><strong>Malgache :</strong> Maternel</li>
+                    <li><strong>Français :</strong> Courant</li>
+                    <li><strong>Anglais :</strong> Débutant</li>
+                </ul>
+            </div>
+            
+            <div class="theme-switcher">
+                <button class="btn-toggle">
+                    <span class="light-icon"><i data-feather="sun"></i></span>
+                    <span class="dark-icon"><i data-feather="moon"></i></span>
+                </button>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <section class="education-section">
+                <h3><i data-feather="award"></i> Formation</h3>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">En cours</div>
+                        <div class="timeline-content">
+                            <h4>Licence 1 en Informatique</h4>
+                            <p>UPA Ambohidratrimo</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">2023</div>
+                        <div class="timeline-content">
+                            <h4>Baccalauréat Série A2</h4>
+                            <p>Obtention du diplôme</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="skills-section">
+                <h3><i data-feather="code"></i> Compétences Frontend</h3>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5 Icon" />
+                        <span>HTML5</span>
+                    </div>
+                    <div class="skill-item">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3 Icon" />
+                        <span>CSS3</span>
+                    </div>
+                    <div class="skill-item">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript Icon" />
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+    <script>
+      feather.replace(); // Active les icônes Feather
+    </script>
+</body>
+</html>
